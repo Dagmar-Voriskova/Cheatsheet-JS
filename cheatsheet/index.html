@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Website</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <h1 id="h1-id">Welcome in HTML code</h1>
+    <p id="p1-id">Paragraph <br>
+        second line of the same paragraph</p>
+
+    <ul>
+        <li id="status-id">online</li>
+    </ul>
+
+    <label>Username: </label>
+    <input id="input-id">
+    <button id="button-id">Submit</button>
+
+<!-- counter program -->
+    <label id="countLabel">0</label><br>
+    <div id="btnContainer">
+        <button id="decreaseBtn" class="buttons">Decrease</button>
+        <button id="resetBtn" class="buttons">Reset</button>
+        <button id="increaseBtn" class="buttons">Increase</button>
+    </div>
+<!-- random number generator -->
+    <button id="randomButton">roll</button><br>
+    <label id="randomLabel"></label>
+    <label id="secondRandomLabel"></label> <!-- if I want a second dice, also I can assign class to the labels, then in CSS instead of #randomLabel I will use .labels if I name the class labels and also do not forget to rename the consts in js and add correct number of randomNum consts too -->
+<!-- age input for if condition -->
+    <label>Enter your age:</label><br>
+    <input type="text" id="ifText"><br>
+    <button type="submit" id="ifSubmit">Submit</button>
+    <p id="resultElement"></p>
+<!-- boxes for .checked -->
+    <input type="checkbox" id="checkedBox">
+    <label for="checkedBox">Subscribe</label><br><br> <!-- for - if I clock on the label it checks the box aligned to it -->
+
+    <input type="radio" id="visaBtn" name="card">
+    <label for="visaBtn">Visa</label><br>
+    <input type="radio" id="masterCardBtn" name="card">
+    <label for="masterCardBtn">Master Card</label><br>
+    <input type="radio" id="payPalBtn" name="card">
+    <label for="payPalBtn">PayPal</label><br><br>
+
+    <button type="submit" id="checkedSubmit">Submit</button>
+
+    <p id="checkedSubResult"></p>
+    <p id="checkedPayResult"></p>
+<!-- temperature conversion -->
+    <h3>Temperature conversion:</h3>
+    <input type="number" id="textBox" value="0"><br>
+
+    <input type="radio" id="toFahr" name="unit">
+    <label for="toFahr">Celsius >> Fahrenheit</label><br>
+    <input type="radio" id="toCel" name="unit">
+    <label for="toCel">Fahrenheit >> Celsius</label><br>
+
+    <button type="button" onclick="convert()">Submit</button>
+    <p id="result"></p> <!-- we can add "select a unit" or something similar if we want it to be there present under a select button all the time, in this case we have it only appear via JS code after nothing is filled in the form -->
+<!-- DOM -->
+    <h2 id="welcome-msg">Welcome </h2>
+
+
+
+
+
+
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+/* leave only the desired commented paragraph uncovered since it affects the whole page and since i have everything in one file it changes EVERYTHING */
+/* and dont forget to out-comment the html / js accordingly, it kinda changes the look / functionality of the certain form */
+/*
+// not a comment
+<!-- also not a comment -->
+# of course not a comment
+* do not believe the websites, not a comment also
+<!- not a comment either ->
+""" not a comment """
+CSS doesn't support nested commenting so ...yeah there is way more /** / then i would like....
+*/
+
+body{
+    font-family: Arial, sans-serif; /*(Verdana,...)*/
+    background-color: hsl(0, 0%, 95%);
+    font-size: 1em;
+    text-align: center;
+}
+
+
+/* counter program
+
+#countLabel{
+    display: block;
+    text-align: center;
+    font-size: 2em;
+    font-family: Helvetica;
+}
+
+#buttonContainer{
+    text-align: center;
+}
+
+.buttons{
+    padding: 10px 20px;
+    font-size: 0.5em;
+    color: white;
+    background-color: hsl(214, 100%, 74%);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.25s;
+    display: inline; /* grid or flex or block - one per line, none - not displayed, inline - many taking only space they need
+    /* justify-content: center; /* horizontal
+    /* align-items: center; /* vertical, content or items
+    /* column-gap: 10px;
+    /* position: relative;
+    /* top: 50%;
+    /* transform: translateY(-50%);
+
+}
+
+.buttons:hover{
+    background-color: hsl(214, 100%, 56%);
+}
+*/
+
+
+/* random number generator
+
+#randomButton{
+    font-size: 3em;
+    padding: 5px 25px;
+    border-radius: 5px;
+    margin: 50px;
+}
+
+#randomLabel{
+    font-size: 3em;
+}
+*/
+
+/* .checked
+
+#checkedSubmit{
+    font-size: 1em;
+}
+*/
+
+
+/*temperature conversion
+
+h3{
+    color: blue; /* text of h3 elements will be blue
+}
+form{
+    background-color: hsl(0, 0%, 100%); /* if there is fourth value it means transparency
+    text-align: center;
+    max-width: 350px; /* then the form will take only 350px instead of the entire page
+    margin: auto; /*to the middle of the top of the page
+    padding: 25px; /* distance from the border to the text
+    border-radius: 10px; /* smooth the edges
+    box-shadow: 5px 5px 15px hsla(0, 0%, 0%, 0.3); /*first value = horizontal offset, second value = vertical offset, third value = blur radius followed by the color
+}
+#textBox{
+    width: 50%;
+    text-align: center;
+    font-size: 1.5em;
+    border: 2px solid hsla(0, 0%, 0%, 0.8);
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+label{
+    font-size: 1em;
+    font-weight: bold;
+}
+button{
+    margin-top: 15px;
+    background-color: hsl(0, 100%, 60%); /* the buttons will be red
+    color: white;
+    font-size: 0.8em;
+    border: none;
+    padding: 10px 15px; /* first value is for top and bottom, second for the sides, you can also write for each side
+    border-radius: 5px;
+    cursor: pointer; /* when hovering over the button the cursor will change from arrow to the pointing hand
+}
+button:hover{
+    background-color: hsl(0, 100%, 50%);
+}
+#result{
+    font-size: 1.25em;
+    font-weight: bold;
+}
+*/
+
